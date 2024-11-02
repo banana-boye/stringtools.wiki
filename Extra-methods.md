@@ -1,3 +1,5 @@
+Extra methods that do not necessarily serve much purpose but are a nice QOL for those who would like to use it
+
 ## `string.loadingBar(percentage, width, fill, empty)`
 Creates a simple loading bar string based on a percentage (represented in decimal, eg: 0.5 (50%) 0.7 (70%)) within a specific width
 ```lua
