@@ -1,3 +1,5 @@
+All the functional string methods
+
 ### `string.count(to_count, count)`
 Returns the amount of string in string, useful for counting characters
 ```lua
