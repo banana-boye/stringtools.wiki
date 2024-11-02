@@ -35,7 +35,7 @@ string.wrap("Hellooooooo", 3) --> { "Hel", "loo", "ooo", "oo" }
 **Returns**
 1. `table`: A table with all the sections of the string
 
-## `string.centerX(string, width)`
+### `string.centerX(string, width)`
 Returns the X coordinate necessary to center a string to on a screen (floored)
 ```lua
 string.centerX("Hellooo", 51) --> 22
@@ -49,3 +49,16 @@ write("Helloo") --> Nice and centered :]
 
 **Returns**
 1. `number`: The position to write the string to center it
+
+### `string.split(string, seperator)`
+Returns a table of a string separated by the seperator (non inclusive)
+```lua
+string.split("This is a cool test to show off!") --> {"This", "is", "a", "cool", "test", "to", "show", "off!"}
+string.split("This is a cool test to show off!", "i") --> {"Th", "s ", "s a cool test to show off!"}
+```
+**Parameters**
+1. `string`: The `string` to separate
+2. `seperator`: The seperator `string` that will split the string into parts
+
+**Returns**
+1. `table`: A table with all the separated strings
